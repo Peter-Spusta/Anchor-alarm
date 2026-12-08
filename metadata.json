@@ -1,0 +1,6 @@
+{
+  "name": "Kedge — Anchor Watch & Alarm",
+  "description": "Marine GPS anchor watch and drift alarm with interactive map, adjustable swing radius, anchor drop point correction tools, and loud audio alerts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
